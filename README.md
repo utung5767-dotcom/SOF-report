@@ -1,0 +1,2 @@
+# SOF-report
+inventory
